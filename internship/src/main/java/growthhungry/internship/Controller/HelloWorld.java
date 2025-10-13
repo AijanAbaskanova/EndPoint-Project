@@ -1,4 +1,4 @@
-package growthhungry.internship;
+package growthhungry.internship.Controller;
 
 
 import org.springframework.web.bind.annotation.GetMapping;
